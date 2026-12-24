@@ -1,4 +1,7 @@
-# Custom-RC-Controller
+# Custom-RC-Controller (In the works)
+<img width="1040" height="591" alt="image" src="https://github.com/user-attachments/assets/1089fb8f-0767-4170-bc23-43ee4bc1c185" />
+**Electrical Hardware Design is complete, firmware design & ergonomic design currently in the works**
+
 A custom-designed radio controller for wireless drone operation, built around the STM32F405 microcontroller and ExpressLRS (ELRS) communication protocol.
 The project combines embedded systems, PCB design, power management, wireless communication, and mechanical design to develop a functional RC transmitter from scratch.
 
@@ -31,6 +34,7 @@ The architecture simplifies assembly, troubleshooting, maintenance, and future h
 The transmitter consists of two custom PCBs connected through JST-PH connectors.
 
 ### Main PCB
+<img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/531d9014-cca6-42ed-beff-699a5dfcb100" />
 
 The main PCB handles processing, power management, communication, and analog signal acquisition.
 
@@ -45,6 +49,7 @@ Its primary functions include:
 - Communication with the user interface PCB
 
 ### User Interface PCB
+<img width="1365" height="721" alt="image" src="https://github.com/user-attachments/assets/1a90fdf9-7033-4328-9e6f-741204647599" />
 
 The user interface PCB handles the physical controls and display.
 
